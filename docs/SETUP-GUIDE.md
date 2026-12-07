@@ -11,6 +11,8 @@ Do these in order. Each step lists the gotchas that cost us time.
 
 ## 2. Host the website (Netlify, free)
 
+- Build the site first using [`WEBSITE-BUILD-GUIDE.md`](WEBSITE-BUILD-GUIDE.md) and the
+  [`starter-site/`](../starter-site/) template.
 - A static site (HTML/CSS/JS) is enough for most small businesses.
 - Deploy: drag-and-drop the site folder at app.netlify.com, or `netlify deploy --prod --dir=.`
 - In Netlify: **Domain management → Add custom domain** → `<yourdomain.com>`.
@@ -82,6 +84,10 @@ Do these in order. Each step lists the gotchas that cost us time.
 
 ## 8. Appointments & reminders
 
+- **Online self-booking:** Cal.com — full setup in [`CALCOM-GUIDE.md`](CALCOM-GUIDE.md).
+  Add the Cal.com link to Google Business Profile so a **Book** button appears on Google.
+- **Phone/walk-in bookings:** front desk uses the same calendar (below).
+
 **Phase 1 (free, start here)**
 1. Front desk logs into `contact@` → **Zoho Calendar** → New event:
    `Patient/Client Name — Service`, add their email as a guest, phone in notes.
@@ -94,7 +100,12 @@ Do these in order. Each step lists the gotchas that cost us time.
 - **Zoho Flow** + a WhatsApp Business API provider (AiSensy / Wati / Interakt) to send
   WhatsApp reminders automatically when an appointment is created.
 
-## 9. Handover
+## 9. After launch
+
+See [`LAUNCH-AND-GROWTH.md`](LAUNCH-AND-GROWTH.md): WhatsApp Business, reviews, directories,
+social, metrics and maintenance.
+
+## 10. Handover
 
 - Write the front-desk guide (template in `docs/`) as a Google Doc and share privately.
 - Move ownership of accounts from personal emails to business ones (see TRACKER §7).

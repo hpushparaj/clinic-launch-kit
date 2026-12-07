@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- ============================================================
+     STARTER SITE — replace every [PLACEHOLDER]. Search for "EDIT".
+     ============================================================ -->
+<title>[BUSINESS NAME], [CITY] | [MAIN SERVICE]</title>
+<meta name="description" content="[BUSINESS NAME] in [AREA], [CITY]. [One sentence about your services]. Book online or WhatsApp us.">
+<link rel="canonical" href="https://[yourdomain.com]/">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.png">
+
+<!-- Link previews (WhatsApp, Facebook). Add a 1200x630 image at /og-image.jpg -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="[BUSINESS NAME], [CITY]">
+<meta property="og:description" content="[Short description]">
+<meta property="og:url" content="https://[yourdomain.com]/">
+<meta property="og:image" content="https://[yourdomain.com]/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- EDIT: structured data. Change @type to Dentist / MedicalClinic / BeautySalon / LocalBusiness etc. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "[BUSINESS NAME]",
+  "url": "https://[yourdomain.com]/",
+  "telephone": "+91XXXXXXXXXX",
+  "email": "contact@[yourdomain.com]",
+  "image": "https://[yourdomain.com]/og-image.jpg",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[Street address]",
+    "addressLocality": "[City]",
+    "addressRegion": "[State]",
+    "postalCode": "[PIN]",
+    "addressCountry": "IN"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 0.0, "longitude": 0.0 },
+  "hasMap": "[Google Maps share link]",
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "10:00",
+    "closes": "20:00"
+  }]
+}
+</script>
+
+<style>
+  :root{ --brand:#1f6feb; --ink:#1d2433; --muted:#5b6475; --bg:#f7f8fb; --card:#fff; --radius:14px; }
+  *{box-sizing:border-box} html{scroll-behavior:smooth}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+  a{color:var(--brand)} img{max-width:100%;display:block}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;background:#fff;border-bottom:1px solid #e6e8ee;z-index:10}
+  nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  nav .logo{font-weight:700;font-size:20px;text-decoration:none;color:var(--ink)}
+  nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0} nav ul a{text-decoration:none;color:var(--ink)}
+  .btn{display:inline-block;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600;border:2px solid var(--brand);min-height:44px;cursor:pointer;font-size:16px}
+  .btn-primary{background:var(--brand);color:#fff} .btn-ghost{background:transparent;color:var(--brand)}
+  section{padding:72px 0} h1{font-size:clamp(32px,5vw,48px);line-height:1.15;margin:0 0 16px} h2{font-size:32px;margin:0 0 12px}
+  .hero p{font-size:20px;color:var(--muted);max-width:620px} .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+  .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{background:var(--card);border-radius:var(--radius);padding:24px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  .about{display:grid;gap:32px;grid-template-columns:1fr 2fr;align-items:center}
+  .about>*{min-width:0}
+  .about img{width:100%;height:auto;border-radius:var(--radius);background:#dde3ee;aspect-ratio:4/5;object-fit:cover}
+  blockquote{margin:0} blockquote footer{color:var(--muted);margin-top:8px;font-size:15px}
+  form{display:grid;gap:12px} input,select,textarea{font:inherit;padding:12px;border:1px solid #cfd5e0;border-radius:10px;width:100%}
+  .est input{width:auto;flex:none}
+  .est label{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #eee}
+  .est-total{font-size:22px;font-weight:700;margin-top:12px}
+  .contact{display:grid;gap:24px;grid-template-columns:1fr 1fr}
+  .contact iframe{width:100%;height:320px;border:0;border-radius:var(--radius)}
+  .fab{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;border-radius:999px;padding:14px 18px;font-weight:700;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+  footer.site{background:#111827;color:#cbd2e0;padding:32px 0;font-size:15px} footer.site a{color:#fff}
+  @media (max-width:760px){ nav ul{display:none} .about,.contact{grid-template-columns:1fr} section{padding:48px 0} }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <a class="logo" href="#">[BUSINESS NAME]</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#prices">Prices</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-primary" href="#book">Book</a>
+  </nav>
+</header>
+
+<main>
+<!-- EDIT: hero -->
+<section class="hero">
+  <div class="wrap">
+    <h1>[Your one-line promise, e.g. "Gentle dental care in AREA, CITY"]</h1>
+    <p>[Who you help and why choose you, in one or two sentences.]</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#book">Book an appointment</a>
+      <a class="btn btn-ghost" id="waHero" href="#">WhatsApp us</a>
+      <a class="btn btn-ghost" href="tel:+91XXXXXXXXXX">Call</a>
+    </div>
+  </div>
+</section>
+
+<!-- EDIT: about -->
+<section id="about">
+  <div class="wrap about">
+    <img src="owner.jpg" alt="[Owner name], [Title]" loading="lazy" width="400" height="500">
+    <div>
+      <h2>Meet [Owner name]</h2>
+      <p>[Bio: qualifications, experience, what patients/customers can expect.]</p>
+      <p><strong>Registration no.:</strong> [XXXX]</p>
+    </div>
+  </div>
+</section>
+
+<!-- EDIT: services -->
+<section id="services">
+  <div class="wrap">
+    <h2>Services</h2>
+    <div class="grid">
+      <div class="card"><h3>[Service 1]</h3><p>[One or two lines.]</p></div>
+      <div class="card"><h3>[Service 2]</h3><p>[One or two lines.]</p></div>
+      <div class="card"><h3>[Service 3]</h3><p>[One or two lines.]</p></div>
+      <div class="card"><h3>[Service 4]</h3><p>[One or two lines.]</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Optional: cost estimator. EDIT the SERVICES list in the script below. Delete this section if not needed. -->
+<section id="prices">
+  <div class="wrap">
+    <h2>Estimate your cost</h2>
+    <p>Tick what you need. Prices are indicative; your final quote is given after consultation.</p>
+    <div class="card est">
+      <div id="estList"></div>
+      <div class="est-total" id="estTotal">Select a service</div>
+    </div>
+  </div>
+</section>
+
+<!-- EDIT: reviews (real ones only) -->
+<section id="reviews">
+  <div class="wrap">
+    <h2>What people say</h2>
+    <div class="grid">
+      <blockquote class="card">"[Review text]"<footer>— [Name]</footer></blockquote>
+      <blockquote class="card">"[Review text]"<footer>— [Name]</footer></blockquote>
+      <blockquote class="card">"[Review text]"<footer>— [Name]</footer></blockquote>
+    </div>
+    <p><a href="[Google review link or Maps link]" target="_blank" rel="noopener">Read all reviews on Google →</a></p>
+  </div>
+</section>
+
+<!-- Booking: Cal.com calendar + WhatsApp fallback -->
+<section id="book">
+  <div class="wrap">
+    <h2>Book an appointment</h2>
+    <div class="card" id="calWrap"><div id="cal-embed" style="width:100%;min-height:600px;overflow:auto"></div></div>
+    <h3 style="margin-top:32px">Or send us your details on WhatsApp</h3>
+    <form id="waForm" class="card">
+      <input id="fName" placeholder="Your name" required>
+      <select id="fService" aria-label="Service">
+        <option>General check-up</option>
+        <option>[Service 2]</option>
+        <option>[Service 3]</option>
+        <option>Other</option>
+      </select>
+      <input id="fDate" type="date" aria-label="Preferred date">
+      <textarea id="fMsg" rows="3" placeholder="Anything else? (optional)"></textarea>
+      <button class="btn btn-primary" type="submit">Send on WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<!-- EDIT: contact -->
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Visit us</h2>
+      <p><strong>[BUSINESS NAME]</strong><br>[Street address]<br>[City] – [PIN]</p>
+      <p><strong>Hours:</strong> Mon–Sat, 10:00–20:00</p>
+      <p>📞 <a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a><br>
+         ✉️ <a href="mailto:contact@[yourdomain.com]">contact@[yourdomain.com]</a></p>
+      <div class="actions">
+        <a class="btn btn-primary" href="[Google Maps share link]" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+    <!-- Google Maps → your place → Share → Embed a map → paste the iframe src here -->
+    <iframe src="[Google Maps embed URL]" loading="lazy" title="Map to [BUSINESS NAME]" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+</main>
+
+<a class="fab" id="waFab" href="#" aria-label="Chat on WhatsApp">WhatsApp</a>
+
+<footer class="site">
+  <div class="wrap">
+    <p>[BUSINESS NAME] · [Street address], [City] – [PIN] · <a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a></p>
+    <p>© <span id="yr"></span> [BUSINESS NAME] · <a href="/privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script>
+  // ===== EDIT these settings =====
+  const WHATSAPP_NUMBER = "91XXXXXXXXXX";          // country code + number, no + or spaces
+  const BUSINESS_NAME   = "[BUSINESS NAME]";
+  const CAL_LINK        = "";                      // e.g. "yourclinic/consultation" — leave "" until ready
+  const BRAND_COLOR     = "#1f6feb";
+  const SERVICES = [                               // estimator: name, min, max (₹). Indicative only.
+    { name: "[Service 1]", min: 500,  max: 1000 },
+    { name: "[Service 2]", min: 2000, max: 4000 },
+    { name: "[Service 3]", min: 5000, max: 9000 },
+  ];
+  // ================================
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  const wa = (text) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+  const hello = `Hi ${BUSINESS_NAME}, I'd like to book an appointment.`;
+  document.getElementById('waHero').href = wa(hello);
+  document.getElementById('waFab').href  = wa(hello);
+
+  document.getElementById('waForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = document.getElementById('fName').value.trim();
+    const svc  = document.getElementById('fService').value;
+    const date = document.getElementById('fDate').value;
+    const msg  = document.getElementById('fMsg').value.trim();
+    let text = `Hi ${BUSINESS_NAME}, I'm ${name}. I'd like an appointment for: ${svc}.`;
+    if (date) text += ` Preferred date: ${date}.`;
+    if (msg)  text += ` ${msg}`;
+    window.open(wa(text), '_blank');
+  });
+
+  // Cost estimator
+  const fmt = (n) => "₹" + n.toLocaleString("en-IN");
+  const list = document.getElementById('estList'), total = document.getElementById('estTotal');
+  SERVICES.forEach((s, i) => {
+    list.insertAdjacentHTML('beforeend',
+      `<label><input type="checkbox" value="${i}"> <span>${s.name} <small>(${fmt(s.min)} – ${fmt(s.max)})</small></span></label>`);
+  });
+  list.addEventListener('change', () => {
+    const picked = [...list.querySelectorAll('input:checked')].map(c => SERVICES[c.value]);
+    if (!picked.length) { total.textContent = "Select a service"; return; }
+    const min = picked.reduce((a, s) => a + s.min, 0), max = picked.reduce((a, s) => a + s.max, 0);
+    total.textContent = `Estimated: ${fmt(min)} – ${fmt(max)}`;
+  });
+
+  // Cal.com inline embed (see docs/CALCOM-GUIDE.md). Hidden until CAL_LINK is set.
+  if (CAL_LINK) {
+    (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+    Cal("init", "booking", { origin: "https://cal.com" });
+    Cal.ns.booking("inline", { elementOrSelector: "#cal-embed", calLink: CAL_LINK,
+      config: { layout: "month_view", theme: "light" } });
+    Cal.ns.booking("ui", { cssVarsPerTheme: { light: { "cal-brand": BRAND_COLOR } } });
+  } else {
+    document.getElementById('calWrap').style.display = 'none';
+  }
+</script>
+</body>
+</html>

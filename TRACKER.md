@@ -45,7 +45,9 @@ Last updated: <YYYY-MM-DD>
 | — Mailbox 2 | `<owner>@<yourdomain.com>` | mail.zoho.com | Owner |
 | Google Search Console | `<email>` | search.google.com/search-console | Domain property, DNS TXT verified |
 | Google Business Profile | `<email>` | business.google.com | Status: |
-| Booking tool | `<email>` |  |  |
+| Cal.com | `<business email>` | cal.com/`<username>` | Event types: |
+| WhatsApp Business | `<phone>` | wa.me/`<number>` | On business phone |
+| Analytics (optional) | `<email>` |  |  |
 
 (Passwords: stored in password manager — NOT here.)
 
@@ -72,7 +74,10 @@ _Use the Zoho datacenter shown in your Zoho console (e.g., `zoho.com` vs `zoho.i
 
 ## 4. Setup checklist
 
+- [ ] Content gathered: bio, services, prices, photos, logo, hours, map link
 - [ ] Buy domain (WHOIS privacy on)
+- [ ] Website built from `starter-site/` (WhatsApp number, estimator, map, schema, favicon, OG image)
+- [ ] Privacy page filled in
 - [ ] Deploy website to Netlify
 - [ ] Point domain to Netlify (A + CNAME), confirm HTTPS 🔒
 - [ ] Update site URLs (canonical / OG / sitemap / robots) to the real domain
@@ -82,6 +87,12 @@ _Use the Zoho datacenter shown in your Zoho console (e.g., `zoho.com` vs `zoho.i
 - [ ] Google Business Profile: create, verify, add phone + website + hours + photos
 - [ ] GBP opening date set to the real (past) date so reviews are enabled
 - [ ] Collect first 5–10 genuine reviews
+- [ ] Cal.com: account (business email), calendar connected, availability, event types, booking questions
+- [ ] Cal.com link added to website embed + Google Business Profile booking link
+- [ ] Test booking made and cancelled
+- [ ] Pre-launch checklist passed (WEBSITE-BUILD-GUIDE §12)
+- [ ] WhatsApp Business set up (profile, greeting, away message, quick replies)
+- [ ] Listed on Bing Places, Apple Business Connect, local/industry directories
 - [ ] Front-desk handover doc written and shared
 - [ ] Real content: photos, team, testimonials, registration numbers
 
